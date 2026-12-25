@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "generator": "Mulberry32",
+  "seed": 20261224,
+  "runIds": [
+    1,
+    1000
+  ],
+  "firstCorrect": 702,
+  "switchAfterRound": 40,
+  "reportsPerRound": 5,
+  "accuracy": 0.7,
+  "roundsPerPhase": 40000,
+  "rules": [
+    {
+      "method": "Permanent",
+      "wrongBefore": 346,
+      "wrongAfter": 36514
+    },
+    {
+      "method": "Last 8 rounds",
+      "wrongBefore": 452,
+      "wrongAfter": 3842
+    },
+    {
+      "method": "Fading",
+      "wrongBefore": 476,
+      "wrongAfter": 3031
+    }
+  ]
+}

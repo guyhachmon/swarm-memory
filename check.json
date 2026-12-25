@@ -1,0 +1,82 @@
+{
+  "generator": "NumPy PCG64",
+  "seed": 20261224,
+  "runs": 10000,
+  "firstCorrect": 7052,
+  "units": "Wrong choices in first phase and second phase. No switch uses a split at 40.",
+  "after40": {
+    "permanent": [
+      3929,
+      364517
+    ],
+    "8": [
+      4819,
+      38421
+    ],
+    "fading": [
+      5120,
+      30474
+    ],
+    "4": [
+      11601,
+      25605
+    ]
+  },
+  "after10": {
+    "permanent": [
+      3904,
+      102004
+    ],
+    "8": [
+      3923,
+      39085
+    ],
+    "fading": [
+      4193,
+      28724
+    ],
+    "4": [
+      4835,
+      32202
+    ]
+  },
+  "noSwitch": {
+    "permanent": [
+      3929,
+      0
+    ],
+    "8": [
+      4819,
+      1311
+    ],
+    "fading": [
+      5120,
+      1101
+    ],
+    "4": [
+      11601,
+      9030
+    ]
+  },
+  "publishedCSV": {
+    "firstCorrect": 702,
+    "errors": {
+      "permanent": [
+        346,
+        36514
+      ],
+      "8": [
+        452,
+        3842
+      ],
+      "fading": [
+        476,
+        3031
+      ],
+      "4": [
+        1133,
+        2584
+      ]
+    }
+  }
+}
